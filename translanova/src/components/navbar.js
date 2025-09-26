@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import './navbar.css';
 
 function NavBar() {
+    
     return (
         <nav className="navbar navbar-expand-sm sticky-top">
             <div className="container-fluid">
@@ -53,7 +54,7 @@ function NavBar() {
                 </div>
 
                 <button className="login_btn">
-                    <i className="fa fa-user" aria-hidden="true"></i>
+                    <Link classname="login_pg" to="/login"><i className="fa fa-user" aria-hidden="true"></i></Link>
                 </button>
             </div>
         </nav>

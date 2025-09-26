@@ -20,6 +20,10 @@ nav{
     font-size: 20px;
 }
 
+.login_btn i{
+    color:white;
+}
+
 .nav-link{
     text-decoration: none;
     color:black;

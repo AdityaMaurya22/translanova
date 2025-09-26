@@ -9,9 +9,11 @@ import card_img1 from '../images/logo1.png';
 import card_img2 from '../images/logo2.png';
 import card_img3 from '../images/logo3.png';
 import video from '../images/video_test.mp4';
+import { useNavigate } from "react-router-dom";
 
 
 function Home() {
+    const navigate = useNavigate();
     return (
         <div className="home_pg">
             <section className="home_sect1">
@@ -61,7 +63,7 @@ function Home() {
                                                 <h2>Video Translator</h2>
                                                 <p>Translate video content with synced subtitles and voiceover for a seamless multilingual experience.</p>
                                             </div>
-                                            <button>Translate Video</button>
+                                            <button onClick={() => navigate("/video")}>Translate Video</button>
                                         </div>
                                         <div className="card">
                                             <div className="card_img">
